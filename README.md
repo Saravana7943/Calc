@@ -295,8 +295,7 @@ function calculate()
 ```
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-19 223546.png>)
-![alt text](<Screenshot 2026-12-19 223859.png>)
-
+![alt text](<CalculatorApp/Screenshot 2026-12-19 223546.png>)
+![alt text](<CalculatorApp/Screenshot 2026-12-19 223859.png>)
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
